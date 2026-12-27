@@ -18,7 +18,7 @@ class Launcher {
  static Dictionary<string,object> cfg=new Dictionary<string,object>{{"language","pt"},{"modsDir",""},{"gameDir",""},{"executable",""},{"installBackup",""},{"nativeBundle",""},{"cardsBundle",""},{"bonusBundle",""}};
  static object gate=new object();
  static Dictionary<string,object> job=new Dictionary<string,object>{{"state","idle"},{"percent",0},{"error",""}};
- const string Version="1.3.0";
+ const string Version="1.3.1";
  const string DiscordUrl="";
  static Dictionary<string,object> updateInfo=null;
  static string updateState="idle",updateError="";
