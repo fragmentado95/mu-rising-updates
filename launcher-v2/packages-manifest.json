@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "packages": {
+    "bepinex-pack.zip": {
+      "version": "1.733.2",
+      "sha256": "eabfb53d80bed427ddbd1ecf8af4dcd6e82e152809d44ab3218d0a09984f491c",
+      "parts": [
+        {
+          "url": "packages/bepinex-pack.zip.part01",
+          "sha256": "bc77da889fbf46ac423f7706d239cfad6b8842a51c12deb6ad577ef707b14930"
+        },
+        {
+          "url": "packages/bepinex-pack.zip.part02",
+          "sha256": "a3d702afc7eafca693a0c622f373cc5d9dd237d4c4931ff15659540abc07211e"
+        },
+        {
+          "url": "packages/bepinex-pack.zip.part03",
+          "sha256": "7a1b1f66f1beb7617315fc8e6073509aedcada86b1f3c8d81d1f9766da626d35"
+        },
+        {
+          "url": "packages/bepinex-pack.zip.part04",
+          "sha256": "5d03dda142026ac5c367963096f3cd60ef112e304756b591e886a21f90e68c46"
+        }
+      ]
+    },
+    "native-plugins.zip": {
+      "version": "1",
+      "sha256": "016641f46cd1cad12c9fe9e1388b8ea748a36797d948a82dedaa9bf2608cf6a7",
+      "parts": [
+        {
+          "url": "packages/native-plugins.zip.part01",
+          "sha256": "476ec2cef336342cb1696837794cdb1a52e4f6c8221562be59637665d13f981a"
+        },
+        {
+          "url": "packages/native-plugins.zip.part02",
+          "sha256": "41e2eabe993d5c41cde70f3fbfe73ae9f20461334d98204ab02d060ce1035893"
+        },
+        {
+          "url": "packages/native-plugins.zip.part03",
+          "sha256": "259af013ff2d1d2e39ed5d8b1e0d1cf0d5839f26df0d9184fd75ee8efe999b12"
+        }
+      ]
+    },
+    "community-plugins.zip": {
+      "version": "1",
+      "sha256": "d28c818d9e8f34603b1e87328d17cc6bc105a343de58f2d5328fb82e2b350144",
+      "parts": [
+        {
+          "url": "packages/community-plugins.zip",
+          "sha256": "d28c818d9e8f34603b1e87328d17cc6bc105a343de58f2d5328fb82e2b350144"
+        }
+      ]
+    },
+    "capture-cards.zip": {
+      "version": "1",
+      "sha256": "28bab616d0fa312abe2cf11e12de394cbd7da9be9d2a9e333281f4c3bbaa51f3",
+      "parts": [
+        {
+          "url": "packages/capture-cards.zip.part01",
+          "sha256": "7e4a0e2f137a38f810e8b75087017d6c1abbb2766e0a2d231f46a12a2087a9bd"
+        },
+        {
+          "url": "packages/capture-cards.zip.part02",
+          "sha256": "3fe54becc1b631e32553318542fb9a7045193d2dbe6fc9b93ae2e380fbac99ce"
+        },
+        {
+          "url": "packages/capture-cards.zip.part03",
+          "sha256": "7032b8a541bf3f1f559e4b3adcc88dbc5b3e9a5d32c6370367dacab8448d5a9c"
+        },
+        {
+          "url": "packages/capture-cards.zip.part04",
+          "sha256": "054bc1007b0708daaf2561d7002941ec5a8cae3d89fc5b847c7d5b290a30de05"
+        },
+        {
+          "url": "packages/capture-cards.zip.part05",
+          "sha256": "53e3fda36a832f387dcbb1061521d7f3fc3e88062f515662b09769ba0f07e8f1"
+        },
+        {
+          "url": "packages/capture-cards.zip.part06",
+          "sha256": "040e88430b0d0a002d773599290b941af47dd2255f3115d700a4622d29b08d74"
+        },
+        {
+          "url": "packages/capture-cards.zip.part07",
+          "sha256": "3f93441bd37c664248de557dac126a9607dcaf7070e977be738c0244d4323b8f"
+        },
+        {
+          "url": "packages/capture-cards.zip.part08",
+          "sha256": "3e8ec9aae4beba2a5ee8b5e8125ea145299ef5d8a291a2a93a8b9a81b6d99f9e"
+        },
+        {
+          "url": "packages/capture-cards.zip.part09",
+          "sha256": "e1d8093c1c6d0ed571b112e9952774eb3109266416057da4208d018c36463cf9"
+        },
+        {
+          "url": "packages/capture-cards.zip.part10",
+          "sha256": "c94d3dd41be90a6b6e5fe8fd3fa42228de9c03b104973f8ff7535325a5baca44"
+        },
+        {
+          "url": "packages/capture-cards.zip.part11",
+          "sha256": "67acfbf0c364c4c1cafb5ad946c4369535b15c02a2e4d61a8f77b8de4a7824ab"
+        },
+        {
+          "url": "packages/capture-cards.zip.part12",
+          "sha256": "3a3b471a9cf6015c1be8e9cd27f50b0e3bbfa65f20065e54af3b723a796019ff"
+        },
+        {
+          "url": "packages/capture-cards.zip.part13",
+          "sha256": "beb4055bcb2fbf5aacf27bbce1464fa037770399a69f458453600c0811802991"
+        },
+        {
+          "url": "packages/capture-cards.zip.part14",
+          "sha256": "124ce146313c415a2516ce80f36623f9c3edc445f6dbd274f72d2583342f5a00"
+        },
+        {
+          "url": "packages/capture-cards.zip.part15",
+          "sha256": "d56365ad317b814c7b4b6f715e6844ff1b602aa3369c8e34a62c6b99ac7045e0"
+        },
+        {
+          "url": "packages/capture-cards.zip.part16",
+          "sha256": "d71faae56703caf1bd9e18b57de3d0c6b655fc822cbb73ff759302b82c17c82a"
+        },
+        {
+          "url": "packages/capture-cards.zip.part17",
+          "sha256": "39a4d96ba2ad81411e5532366f02cbae624d088f6b5b528e46c2504226a70e27"
+        },
+        {
+          "url": "packages/capture-cards.zip.part18",
+          "sha256": "44aacb4f93181521ec2f8e17b456a1ca164e26ea2d88afaf1efeff4d7000392d"
+        },
+        {
+          "url": "packages/capture-cards.zip.part19",
+          "sha256": "a648bd2421cb38113c2020318af4b8e788379d21e926e2c85788c0f54760532f"
+        },
+        {
+          "url": "packages/capture-cards.zip.part20",
+          "sha256": "933ff06eeaf1b2b30923469380e9b84ee72ac54fb3e9c81ad1ff80d35db744ed"
+        },
+        {
+          "url": "packages/capture-cards.zip.part21",
+          "sha256": "777edb102d4cda96f381113ddf9cc366fce8b1b71eba2810204769a5b7812ab4"
+        }
+      ]
+    },
+    "bonus-img.zip": {
+      "version": "1",
+      "sha256": "24f4a80a8c5bdb58f35858c1cb505510d9e95062b051f719fe1e61e5ea67a989",
+      "parts": [
+        {
+          "url": "packages/bonus-img.zip",
+          "sha256": "24f4a80a8c5bdb58f35858c1cb505510d9e95062b051f719fe1e61e5ea67a989"
+        }
+      ]
+    }
+  }
+}

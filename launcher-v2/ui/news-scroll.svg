@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 170"><defs>
+<linearGradient id="gold" x1="0" y1="0" x2=".3" y2="1"><stop stop-color="#fff0b4"/><stop offset=".22" stop-color="#b97a35"/><stop offset=".42" stop-color="#ffe1a0"/><stop offset=".64" stop-color="#98602d"/><stop offset=".82" stop-color="#e7b56a"/><stop offset="1" stop-color="#6e3b20"/></linearGradient>
+<linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff1bd"/><stop offset=".45" stop-color="#b88348"/><stop offset="1" stop-color="#563321"/></linearGradient>
+<radialGradient id="ruby" cx=".32" cy=".27"><stop stop-color="#ffb79b"/><stop offset=".27" stop-color="#e44844"/><stop offset=".7" stop-color="#8b1228"/><stop offset="1" stop-color="#410b1a"/></radialGradient>
+<linearGradient id="paper" x1="0" y1="0" x2=".5" y2="1"><stop stop-color="#ffe7a3"/><stop offset=".4" stop-color="#d6a45e"/><stop offset=".75" stop-color="#b77d3d"/><stop offset="1" stop-color="#ebc27c"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#71303a"/><stop offset=".55" stop-color="#35212a"/><stop offset="1" stop-color="#17141b"/></radialGradient>
+<filter id="shadow" x="-.3" y="-.3" width="1.6" height="1.6"><feGaussianBlur in="SourceAlpha" stdDeviation="4"/><feOffset dy="4"/><feComponentTransfer><feFuncA type="linear" slope=".8"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs><g filter="url(#shadow)" stroke-linejoin="round">
+<path d="M48 36 Q30 35 30 52 L30 66 46 68 45 124 Q44 143 61 146 L150 141 Q170 140 171 122 L156 119 158 49 Q160 32 144 30Z" fill="url(#paper)" stroke="#754721" stroke-width="2.5"/>
+<path d="M48 36 Q60 39 56 53 L54 64 31 65 Q45 58 42 48 Q40 40 32 45" fill="url(#gold)" stroke="#825327" stroke-width="2"/>
+<path d="M61 145 Q49 137 62 127 L157 119 Q176 120 165 135 Q160 143 148 141" fill="url(#gold)" stroke="#805026" stroke-width="2"/>
+<path d="M65 51 140 45M65 58 138 52" stroke="#6c3a24" stroke-width="2"/>
+<path d="M67 68 96 65 95 90 66 93Z" fill="#62332b" stroke="#96602e"/><path d="m69 87 8-12 6 7 8-13 3 16Z" fill="#b98140"/>
+<path d="m104 68 35-3m-35 10 35-3m-35 10 34-3m-72 22 73-6m-73 13 68-6m-67 13 49-4" fill="none" stroke="#744323" stroke-width="2.5"/>
+<g transform="translate(140 112) scale(0.7)"><path d="M0 -12 10 0 0 13 -10 0Z" fill="url(#gold)" stroke="#4c2518" stroke-width="1.5"/><path d="M0 -9 7 0 0 9 -7 0Z" fill="url(#ruby)"/><path d="M0 -8 2 0 0 8 -3 0Z" fill="#ffb394" opacity=".6"/></g></g></svg>

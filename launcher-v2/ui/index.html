@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="pt-BR">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mu Rising</title><link rel="stylesheet" href="/style.css"></head>
+<body>
+<div class="art"></div><div class="vignette"></div>
+<div class="app">
+ <aside class="rail">
+
+  <nav id="nav"></nav>
+  <div class="rail-version">v1.3.0</div>
+ </aside>
+ <main>
+  <header><div class="wordmark"><span class="diamond"></span> MU RISING <span class="header-line"></span></div><label class="language"><span id="globe"></span><select id="language" aria-label="Idioma"><option value="pt">Português (BR)</option><option value="en">English</option></select></label></header>
+  <section class="workspace">
+   <div class="frame">
+    <div class="corner tl"></div><div class="corner tr"></div><div class="corner bl"></div><div class="corner br"></div>
+    <div class="frame-jewel"></div>
+    <div class="panel" id="panel"></div>
+   </div>
+   <div class="launch">
+    <div class="progress-head"><span id="progressLabel"></span><span id="progressValue">0%</span></div>
+    <div class="track"><div id="bar"></div></div>
+    <button class="play" id="play"><span class="play-icon" id="playIcon">▶</span><span id="playText"></span></button>
+   </div>
+  </section>
+ </main>
+</div>
+<div id="toast" role="status"></div>
+<dialog id="modal"><h2 id="modalTitle"></h2><p id="modalText"></p><div class="modal-actions"><button class="action" id="cancel"></button><button class="action danger" id="confirm"></button></div></dialog>
+<dialog id="updateModal" class="update-modal">
+ <div class="update-crest"><img src="/mu-logo.png" alt="Mu Rising"></div>
+ <div class="update-kicker" id="updateKicker"></div><h2 id="updateTitle"></h2>
+ <p id="updateDetails"></p><div id="updateNotes" class="update-notes"></div>
+ <div id="updateProgress" hidden><div class="update-track"><div id="updateBar"></div></div><small id="updatePercent">0%</small></div>
+ <div class="modal-actions"><button class="action" id="laterUpdate"></button><button class="action danger" id="acceptUpdate"></button></div>
+</dialog>
+<script src="/app.js"></script>
+</body>
+</html>
